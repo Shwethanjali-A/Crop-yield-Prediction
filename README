@@ -1,0 +1,30 @@
+This project is a simple IoT-based agriculture monitoring system that collects environmental data from sensors and sends the information to farmers through a Telegram bot.
+The system reads soil moisture, temperature, and humidity values from sensors connected to an ESP32/IoT device. The collected data is sent to a server and displayed to the user through Telegram messages. Users can also select their preferred language.
+Technologies Used
+- Python
+- Flask
+- Telegram Bot API
+- IoT Sensors (Soil Moisture, Temperature, Humidity)
+- ESP32 / Arduino
+- Web Interface
+
+Features
+- Real-time sensor data monitoring
+- Soil moisture tracking
+- Smart irrigation automation
+- Temperature and humidity monitoring
+- Telegram bot notifications
+- Multi-language support (English, Hindi, Kannada)
+- Web link to view crop yield tool
+
+How it works
+1. Sensors collect environmental data.
+2. ESP32 sends data to the Flask server.
+3. The server processes the data.
+4. A Telegram bot sends updates to the user.
+5. Users can choose their preferred language to view the data.
+
+Future Improvements
+- Add machine learning based crop yield prediction
+- Mobile app for farmers
+- Weather data integration
